@@ -1,0 +1,40 @@
+{
+  "name": "vibe-daily-report",
+  "version": "0.1.0",
+  "description": "Generate polished daily markdown reports from Vibe Coding AI session logs.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "vibe-daily-report": "./dist/cli.js"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "clean": "node ./scripts/clean.mjs",
+    "check": "npm run build",
+    "start": "node ./dist/cli.js",
+    "prepublishOnly": "npm run build",
+    "example": "node ./dist/cli.js --input ./examples/sample-logs --date 2026-03-19 --output ./examples/example-report.md"
+  },
+  "keywords": [
+    "cli",
+    "markdown",
+    "obsidian",
+    "report",
+    "typescript",
+    "vibe-coding"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
